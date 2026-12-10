@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "kmgt3x45suqrk155mkstma45",
+      "domain": "secure.smartbearsoftware.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": ".ASPNET",
+      "value": "678DAC4340BA440A5A73973641FE2CCEDF85A07830D8253402FB011F1C684F189E72672760BA2EB84D5B8029DD4D986E721F56CEDA121F044C827FBCF39977372E6BF0005112CB6051735A657C9B1E61A2D4CB57319E4BF32A88B308639D17DF7F99675841971721300F45A5A805D6F16C301BBE",
+      "domain": "secure.smartbearsoftware.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

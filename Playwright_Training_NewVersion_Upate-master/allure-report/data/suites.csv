@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4458","Create Order-Update Order- Verify Order@smoke","chrome","Thu Oct 30 11:38:09 IST 2025","passed","Thu Oct 30 11:38:13 IST 2025","","ScrapData_BaseClass_Method.spec.ts","",""
+"","7225","View Port Test cases @sanity @smoke","chrome","Thu Oct 30 11:38:09 IST 2025","passed","Thu Oct 30 11:38:16 IST 2025","","ViewPort_WebOrder_Login.spec.ts","",""
+"","12018","Create Order Unique Order- Verify Order @smoke","chrome","Thu Oct 30 11:38:13 IST 2025","passed","Thu Oct 30 11:38:25 IST 2025","","WebOrder_Page_Element_Screenshot.spec.ts","",""
+"","9525","Create Order - Update Order - Verify Order @smoke","chrome","Thu Oct 30 11:38:16 IST 2025","passed","Thu Oct 30 11:38:26 IST 2025","","WebOrder_Update_Order_Using_Filter_Locator.spec.ts","",""
+"","14187","Create Order-Update Order- Verify Order @smoke","chrome","Thu Oct 30 11:38:22 IST 2025","passed","Thu Oct 30 11:38:36 IST 2025","","WebOrder_Update_Order_VerifyOrder.spec.ts","",""
+"","12907","Create Order Unique Order- Verify Order @smoke","chrome","Thu Oct 30 11:38:09 IST 2025","passed","Thu Oct 30 11:38:22 IST 2025","","WebOrder_Create_Unique_Order_VerifyOrder.spec.ts","",""
